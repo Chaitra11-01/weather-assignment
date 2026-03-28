@@ -1,0 +1,10 @@
+Prompt 1:
+"Write Python code using asyncio and aiohttp to fetch API data concurrently for multiple cities."
+
+Prompt 2:
+"How to implement error handling in Python async API calls using try-except so the program doesn't crash?"
+
+Prompt 3:
+"Generate a function that creates a personalized apology message based on customer name, city, and weather condition."
+   
+--> These prompts helped implement parallel fetching using asyncio.gather, error handling for invalid cities, and dynamic message generation.
